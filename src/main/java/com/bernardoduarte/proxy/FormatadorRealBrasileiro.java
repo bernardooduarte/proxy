@@ -1,4 +1,4 @@
-package com.bernardoduarte.visitor;
+package com.bernardoduarte.proxy;
 
 public class FormatadorRealBrasileiro extends FormatadorEncadeado {
 
@@ -11,3 +11,5 @@ public class FormatadorRealBrasileiro extends FormatadorEncadeado {
 		return "R$ " + formatadorInterno.formatar(valor);
 	}
 }
+
+

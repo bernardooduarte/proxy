@@ -1,13 +1,13 @@
-package com.bernardoduarte.visitor;
+package com.bernardoduarte.proxy;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class VisitorApplication {
+public class ProxyApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(VisitorApplication.class, args);
+		SpringApplication.run(ProxyApplication.class, args);
 	}
 
 }
