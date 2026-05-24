@@ -1,1 +1,1 @@
-# Padr�o Proxy    
+﻿# Padrão Proxy
